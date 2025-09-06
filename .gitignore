@@ -58,3 +58,8 @@ node_modules/
 
 # Configuration with sensitive data (if any)
 # config-local.properties
+
+# IDE and development tools
+.trae/
+.github/
+.cursor/
