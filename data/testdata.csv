@@ -1,0 +1,7 @@
+username,password,expected_result
+validuser,validpass,success
+invaliduser,invalidpass,failure
+validuser,invalidpass,failure
+invaliduser,validpass,failure
+,validpass,failure
+validuser,,failure
